@@ -61,3 +61,14 @@ A larger dataset would provide stronger insights into sales trends and regional 
 ## Screenshots
 
 Dashboard screenshots will be added here to demonstrate the project's visualisation and reporting features.
+
+## Screenshots
+
+### 1. Interactive Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 2. Marketing Analysis
+![Marketing Analysis](screenshots/marketing-analysis.png)
+
+### 3. Regional Sales Analysis
+![Pivot Tables](screenshots/pivot-tables.png)
