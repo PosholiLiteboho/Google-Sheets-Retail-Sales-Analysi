@@ -72,3 +72,5 @@ Dashboard screenshots will be added here to demonstrate the project's visualisat
 
 ### 3. Regional Sales Analysis
 ![Pivot Tables](screenshots/pivot-tables.png)
+
+https://docs.google.com/spreadsheets/d/1Wz59_zT8TMmrrwFscLjGFspMbAeGvl5R2iA7BlG0h-E/edit?usp=sharing
